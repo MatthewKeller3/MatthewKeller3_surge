@@ -1,0 +1,278 @@
+<svg width="400" height="250" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Futuristic gradient -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0a0e27;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#1a1c3a;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0d0221;stop-opacity:1" />
+    </linearGradient>
+    <!-- Neon glow -->
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="4" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <!-- Cyber grid -->
+    <pattern id="cyberGrid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#00ffff" stroke-width="0.3" opacity="0.2"/>
+    </pattern>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="400" height="250" fill="url(#bgGrad)"/>
+  <rect width="400" height="250" fill="url(#cyberGrid)"/>
+  
+  <!-- Battlefield smoke/effects -->
+  <ellipse cx="40" cy="180" rx="30" ry="15" fill="#00ffff" opacity="0.1">
+    <animate attributeName="opacity" values="0.1;0.2;0.1" dur="3s" repeatCount="indefinite"/>
+  </ellipse>
+  <ellipse cx="360" cy="180" rx="30" ry="15" fill="#8338ec" opacity="0.1">
+    <animate attributeName="opacity" values="0.1;0.2;0.1" dur="3.5s" repeatCount="indefinite"/>
+  </ellipse>
+  
+  <!-- Mech Warrior 1 (Left - Cyan) - ENHANCED -->
+  <g transform="translate(80, 140)" filter="url(#glow)">
+    <!-- Head -->
+    <rect x="-8" y="-30" width="16" height="12" fill="#0d0221" stroke="#00ffff" stroke-width="2" rx="2"/>
+    <circle cx="-3" cy="-25" r="2" fill="#00ffff" opacity="0.8"/>
+    <circle cx="3" cy="-25" r="2" fill="#00ffff" opacity="0.8"/>
+    <!-- Visor -->
+    <rect x="-7" y="-27" width="14" height="3" fill="#00ffff" opacity="0.6"/>
+    <!-- Antenna -->
+    <line x1="0" y1="-30" x2="0" y2="-38" stroke="#00ffff" stroke-width="1"/>
+    <circle cx="0" cy="-38" r="2" fill="#00ffff" opacity="0.8">
+      <animate attributeName="opacity" values="0.8;0.3;0.8" dur="1s" repeatCount="indefinite"/>
+    </circle>
+    
+    <!-- Torso -->
+    <rect x="-12" y="-18" width="24" height="28" fill="#0d0221" stroke="#00ffff" stroke-width="2" rx="3"/>
+    <circle cx="0" cy="-4" r="5" fill="#00ffff" opacity="0.3">
+      <animate attributeName="opacity" values="0.3;0.6;0.3" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <rect x="-8" y="-12" width="4" height="8" fill="#00ffff" opacity="0.2"/>
+    <rect x="4" y="-12" width="4" height="8" fill="#00ffff" opacity="0.2"/>
+    <!-- Chest vents -->
+    <line x1="-6" y1="-8" x2="-6" y2="-2" stroke="#00ffff" stroke-width="0.5" opacity="0.4"/>
+    <line x1="6" y1="-8" x2="6" y2="-2" stroke="#00ffff" stroke-width="0.5" opacity="0.4"/>
+    <!-- Shoulder pads -->
+    <rect x="-15" y="-18" width="5" height="6" fill="#0d0221" stroke="#00ffff" stroke-width="1" rx="1"/>
+    <rect x="10" y="-18" width="5" height="6" fill="#0d0221" stroke="#00ffff" stroke-width="1" rx="1"/>
+    
+    <!-- Left arm (holding weapon) -->
+    <rect x="-18" y="-14" width="6" height="18" fill="#0d0221" stroke="#00ffff" stroke-width="1.5" rx="2"/>
+    <circle x="-15" cy="-5" r="3" fill="#00ffff" opacity="0.3"/>
+    <!-- Weapon -->
+    <rect x="-24" y="2" width="18" height="4" fill="#1a1a1a" stroke="#00ffff" stroke-width="1.5" rx="1"/>
+    <rect x="-28" y="1" width="4" height="6" fill="#0a0a0a" stroke="#00ffff" stroke-width="1"/>
+    <!-- Muzzle flash -->
+    <circle cx="-28" cy="4" r="3" fill="#00ffff" opacity="0.7">
+      <animate attributeName="opacity" values="0.7;0.3;0.7" dur="0.3s" repeatCount="indefinite"/>
+    </circle>
+    
+    <!-- Right arm -->
+    <rect x="12" y="-14" width="6" height="18" fill="#0d0221" stroke="#00ffff" stroke-width="1.5" rx="2"/>
+    
+    <!-- Legs -->
+    <rect x="-10" y="10" width="7" height="20" fill="#0d0221" stroke="#00ffff" stroke-width="1.5" rx="2"/>
+    <rect x="3" y="10" width="7" height="20" fill="#0d0221" stroke="#00ffff" stroke-width="1.5" rx="2"/>
+    <circle cx="-6" cy="20" r="2" fill="#00ffff" opacity="0.3"/>
+    <circle cx="6" cy="20" r="2" fill="#00ffff" opacity="0.3"/>
+    
+    <!-- Energy beam -->
+    <line x1="-28" y1="4" x2="-80" y2="4" stroke="#00ffff" stroke-width="3" opacity="0.8">
+      <animate attributeName="opacity" values="0.8;0.4;0.8" dur="0.3s" repeatCount="indefinite"/>
+    </line>
+  </g>
+  
+  <!-- Explosion effects at impact zones -->
+  <g transform="translate(90, 125)">
+    <polygon points="0,-8 3,-3 8,0 3,3 0,8 -3,3 -8,0 -3,-3" fill="#ff006e" opacity="0.3">
+      <animate attributeName="opacity" values="0.3;0.6;0.3" dur="0.5s" repeatCount="indefinite"/>
+    </polygon>
+  </g>
+  <g transform="translate(310, 125)">
+    <polygon points="0,-8 3,-3 8,0 3,3 0,8 -3,3 -8,0 -3,-3" fill="#ff006e" opacity="0.3">
+      <animate attributeName="opacity" values="0.3;0.6;0.3" dur="0.5s" repeatCount="indefinite"/>
+    </polygon>
+  </g>
+  
+  <!-- Mech Warrior 2 (Center - Pink/Red) - ENHANCED -->
+  <g transform="translate(200, 150)" filter="url(#glow)">
+    <!-- Head -->
+    <rect x="-8" y="-32" width="16" height="12" fill="#0d0221" stroke="#ff006e" stroke-width="2" rx="2"/>
+    <rect x="-6" y="-28" width="12" height="4" fill="#ff006e" opacity="0.6"/>
+    <!-- Commander antenna -->
+    <line x1="0" y1="-32" x2="0" y2="-42" stroke="#ff006e" stroke-width="1.5"/>
+    <circle cx="0" cy="-42" r="3" fill="#ff006e" opacity="0.9">
+      <animate attributeName="opacity" values="0.9;0.4;0.9" dur="0.8s" repeatCount="indefinite"/>
+    </circle>
+    
+    <!-- Torso -->
+    <rect x="-14" y="-20" width="28" height="32" fill="#0d0221" stroke="#ff006e" stroke-width="2" rx="3"/>
+    <circle cx="0" cy="-4" r="6" fill="#ff006e" opacity="0.4">
+      <animate attributeName="opacity" values="0.4;0.8;0.4" dur="1.5s" repeatCount="indefinite"/>
+    </circle>
+    <rect x="-10" y="-14" width="6" height="10" fill="#ff006e" opacity="0.2"/>
+    <rect x="4" y="-14" width="6" height="10" fill="#ff006e" opacity="0.2"/>
+    <!-- Heavy armor plating -->
+    <rect x="-12" y="-18" width="8" height="6" fill="#0d0221" stroke="#ff006e" stroke-width="1" rx="1"/>
+    <rect x="4" y="-18" width="8" height="6" fill="#0d0221" stroke="#ff006e" stroke-width="1" rx="1"/>
+    <line x1="-8" y1="-8" x2="-8" y2="2" stroke="#ff006e" stroke-width="0.5" opacity="0.4"/>
+    <line x1="8" y1="-8" x2="8" y2="2" stroke="#ff006e" stroke-width="0.5" opacity="0.4"/>
+    
+    <!-- Both arms with weapons -->
+    <rect x="-22" y="-16" width="8" height="20" fill="#0d0221" stroke="#ff006e" stroke-width="1.5" rx="2"/>
+    <rect x="14" y="-16" width="8" height="20" fill="#0d0221" stroke="#ff006e" stroke-width="1.5" rx="2"/>
+    
+    <!-- Dual weapons -->
+    <rect x="-30" y="2" width="20" height="5" fill="#1a1a1a" stroke="#ff006e" stroke-width="1.5" rx="1"/>
+    <rect x="10" y="2" width="20" height="5" fill="#1a1a1a" stroke="#ff006e" stroke-width="1.5" rx="1"/>
+    
+    <!-- Muzzle flashes -->
+    <circle cx="-30" cy="4.5" r="4" fill="#ff006e" opacity="0.7">
+      <animate attributeName="opacity" values="0.7;0.3;0.7" dur="0.25s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="30" cy="4.5" r="4" fill="#ff006e" opacity="0.7">
+      <animate attributeName="opacity" values="0.7;0.3;0.7" dur="0.25s" repeatCount="indefinite"/>
+    </circle>
+    
+    <!-- Legs -->
+    <rect x="-12" y="12" width="8" height="22" fill="#0d0221" stroke="#ff006e" stroke-width="1.5" rx="2"/>
+    <rect x="4" y="12" width="8" height="22" fill="#0d0221" stroke="#ff006e" stroke-width="1.5" rx="2"/>
+    
+    <!-- Energy beams -->
+    <line x1="-30" y1="4.5" x2="-100" y2="-10" stroke="#ff006e" stroke-width="3" opacity="0.8">
+      <animate attributeName="opacity" values="0.8;0.4;0.8" dur="0.25s" repeatCount="indefinite"/>
+    </line>
+    <line x1="30" y1="4.5" x2="100" y2="-10" stroke="#ff006e" stroke-width="3" opacity="0.8">
+      <animate attributeName="opacity" values="0.8;0.4;0.8" dur="0.25s" repeatCount="indefinite"/>
+    </line>
+  </g>
+  
+  <!-- Mech Warrior 3 (Right - Purple) -->
+  <g transform="translate(320, 140)" filter="url(#glow)">
+    <!-- Head -->
+    <rect x="-8" y="-30" width="16" height="12" fill="#0d0221" stroke="#8338ec" stroke-width="2" rx="2"/>
+    <circle cx="-3" cy="-25" r="2" fill="#8338ec" opacity="0.8"/>
+    <circle cx="3" cy="-25" r="2" fill="#8338ec" opacity="0.8"/>
+    <rect x="-7" y="-27" width="14" height="3" fill="#8338ec" opacity="0.6"/>
+    
+    <!-- Torso -->
+    <rect x="-12" y="-18" width="24" height="28" fill="#0d0221" stroke="#8338ec" stroke-width="2" rx="3"/>
+    <circle cx="0" cy="-4" r="4" fill="#8338ec" opacity="0.4"/>
+    <rect x="-8" y="-12" width="4" height="8" fill="#8338ec" opacity="0.2"/>
+    <rect x="4" y="-12" width="4" height="8" fill="#8338ec" opacity="0.2"/>
+    
+    <!-- Right arm (holding weapon) -->
+    <rect x="12" y="-14" width="6" height="18" fill="#0d0221" stroke="#8338ec" stroke-width="1.5" rx="2"/>
+    <circle x="15" cy="-5" r="3" fill="#8338ec" opacity="0.3"/>
+    <!-- Weapon -->
+    <rect x="6" y="2" width="18" height="4" fill="#1a1a1a" stroke="#8338ec" stroke-width="1.5" rx="1"/>
+    <rect x="24" y="1" width="4" height="6" fill="#0a0a0a" stroke="#8338ec" stroke-width="1"/>
+    <!-- Muzzle flash -->
+    <circle cx="28" cy="4" r="3" fill="#8338ec" opacity="0.7">
+      <animate attributeName="opacity" values="0.7;0.3;0.7" dur="0.3s" repeatCount="indefinite"/>
+    </circle>
+    
+    <!-- Left arm -->
+    <rect x="-18" y="-14" width="6" height="18" fill="#0d0221" stroke="#8338ec" stroke-width="1.5" rx="2"/>
+    
+    <!-- Legs -->
+    <rect x="-10" y="10" width="7" height="20" fill="#0d0221" stroke="#8338ec" stroke-width="1.5" rx="2"/>
+    <rect x="3" y="10" width="7" height="20" fill="#0d0221" stroke="#8338ec" stroke-width="1.5" rx="2"/>
+    <circle cx="-6" cy="20" r="2" fill="#8338ec" opacity="0.3"/>
+    <circle cx="6" cy="20" r="2" fill="#8338ec" opacity="0.3"/>
+    
+    <!-- Energy beam -->
+    <line x1="28" y1="4" x2="80" y2="4" stroke="#8338ec" stroke-width="3" opacity="0.8">
+      <animate attributeName="opacity" values="0.8;0.4;0.8" dur="0.3s" repeatCount="indefinite"/>
+    </line>
+  </g>
+  
+  <!-- Target impacts (left) -->
+  <g transform="translate(40, 145)">
+    <circle cx="0" cy="0" r="8" fill="none" stroke="#00ffff" stroke-width="2" opacity="0.6">
+      <animate attributeName="r" from="3" to="12" dur="1s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" from="0.8" to="0" dur="1s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="0" cy="0" r="3" fill="#00ffff" opacity="0.8"/>
+  </g>
+  
+  <!-- Target impacts (center left) -->
+  <g transform="translate(90, 125)">
+    <circle cx="0" cy="0" r="8" fill="none" stroke="#ff006e" stroke-width="2" opacity="0.6">
+      <animate attributeName="r" from="3" to="12" dur="0.8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" from="0.8" to="0" dur="0.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="0" cy="0" r="3" fill="#ff006e" opacity="0.8"/>
+  </g>
+  
+  <!-- Target impacts (center right) -->
+  <g transform="translate(310, 125)">
+    <circle cx="0" cy="0" r="8" fill="none" stroke="#ff006e" stroke-width="2" opacity="0.6">
+      <animate attributeName="r" from="3" to="12" dur="0.8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" from="0.8" to="0" dur="0.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="0" cy="0" r="3" fill="#ff006e" opacity="0.8"/>
+  </g>
+  
+  <!-- Target impacts (right) -->
+  <g transform="translate(360, 145)">
+    <circle cx="0" cy="0" r="8" fill="none" stroke="#8338ec" stroke-width="2" opacity="0.6">
+      <animate attributeName="r" from="3" to="12" dur="1s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" from="0.8" to="0" dur="1s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="0" cy="0" r="3" fill="#8338ec" opacity="0.8"/>
+  </g>
+  
+  <!-- Energy particles in air -->
+  <circle cx="150" cy="125" r="1.5" fill="#00ffff" opacity="0.6">
+    <animate attributeName="cx" from="120" to="60" dur="0.5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" from="0.6" to="0" dur="0.5s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="250" cy="130" r="1.5" fill="#ff006e" opacity="0.6">
+    <animate attributeName="cx" from="220" to="140" dur="0.4s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" from="0.6" to="0" dur="0.4s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="270" cy="130" r="1.5" fill="#8338ec" opacity="0.6">
+    <animate attributeName="cx" from="280" to="350" dur="0.5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" from="0.6" to="0" dur="0.5s" repeatCount="indefinite"/>
+  </circle>
+  
+  <!-- Enhanced HUD overlay -->
+  <g filter="url(#glow)">
+    <!-- Top bar -->
+    <rect x="10" y="10" width="380" height="30" fill="#000000" stroke="#00ffff" stroke-width="1" opacity="0.3" rx="3"/>
+    <text x="20" y="27" font-family="monospace" font-size="11" font-weight="bold" fill="#00ffff" opacity="0.9">TRIFECTA STRIKE PROTOCOL</text>
+    <text x="280" y="27" font-family="monospace" font-size="8" fill="#ff006e" opacity="0.8">STATUS: ENGAGED</text>
+    <line x1="20" y1="32" x2="380" y2="32" stroke="#00ffff" stroke-width="0.5" opacity="0.3"/>
+    
+    <!-- Mech status indicators -->
+    <text x="20" y="50" font-family="monospace" font-size="7" fill="#00ffff" opacity="0.6">UNIT-1: ONLINE</text>
+    <rect x="80" y="43" width="30" height="8" fill="#000000" stroke="#00ffff" stroke-width="0.5" opacity="0.3"/>
+    <rect x="81" y="44" width="28" height="6" fill="#00ffff" opacity="0.4"/>
+    
+    <text x="140" y="50" font-family="monospace" font-size="7" fill="#ff006e" opacity="0.6">UNIT-2: ONLINE</text>
+    <rect x="200" y="43" width="30" height="8" fill="#000000" stroke="#ff006e" stroke-width="0.5" opacity="0.3"/>
+    <rect x="201" y="44" width="28" height="6" fill="#ff006e" opacity="0.4"/>
+    
+    <text x="260" y="50" font-family="monospace" font-size="7" fill="#8338ec" opacity="0.6">UNIT-3: ONLINE</text>
+    <rect x="320" y="43" width="30" height="8" fill="#000000" stroke="#8338ec" stroke-width="0.5" opacity="0.3"/>
+    <rect x="321" y="44" width="28" height="6" fill="#8338ec" opacity="0.4"/>
+    
+    <!-- Bottom tactical readout -->
+    <rect x="10" y="205" width="120" height="35" fill="#000000" stroke="#00ffff" stroke-width="1" opacity="0.3" rx="3"/>
+    <text x="15" y="218" font-family="monospace" font-size="7" fill="#00ffff" opacity="0.7">TARGETS ENGAGED</text>
+    <text x="15" y="228" font-family="monospace" font-size="11" font-weight="bold" fill="#ff006e" opacity="0.9">04</text>
+    <text x="35" y="228" font-family="monospace" font-size="7" fill="#00ffff" opacity="0.6">/04 ELIMINATED</text>
+    <text x="15" y="236" font-family="monospace" font-size="6" fill="#00ffff" opacity="0.5">EFFICIENCY: 100%</text>
+    
+    <!-- Right side mission timer -->
+    <rect x="270" y="205" width="120" height="35" fill="#000000" stroke="#00ffff" stroke-width="1" opacity="0.3" rx="3"/>
+    <text x="275" y="218" font-family="monospace" font-size="7" fill="#00ffff" opacity="0.7">MISSION TIMER</text>
+    <text x="275" y="230" font-family="monospace" font-size="12" font-weight="bold" fill="#00ffff" opacity="0.9">00:47</text>
+    <text x="275" y="237" font-family="monospace" font-size="6" fill="#8338ec" opacity="0.6">OPTIMAL PERFORMANCE</text>
+  </g>
+</svg>

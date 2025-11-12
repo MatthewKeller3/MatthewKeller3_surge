@@ -1,0 +1,201 @@
+<svg width="400" height="250" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Dark tactical gradient -->
+    <linearGradient id="tacBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#000000;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#0a0a0a;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1a1a1a;stop-opacity:1" />
+    </linearGradient>
+    <!-- Red targeting laser -->
+    <linearGradient id="redLaser" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#ff0000;stop-opacity:0" />
+      <stop offset="50%" style="stop-color:#ff0000;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ff0000;stop-opacity:0" />
+    </linearGradient>
+    <!-- Neon green accent -->
+    <linearGradient id="greenGlow" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#39ff14;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#00ff41;stop-opacity:1" />
+    </linearGradient>
+    <!-- Glow effect -->
+    <filter id="targetGlow">
+      <feGaussianBlur stdDeviation="4" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <!-- Crosshair grid -->
+    <pattern id="crosshairGrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#00ff41" stroke-width="0.2" opacity="0.15"/>
+    </pattern>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="400" height="250" fill="url(#tacBg)"/>
+  <rect width="400" height="250" fill="url(#crosshairGrid)"/>
+  
+  <!-- HUD scan lines -->
+  <rect width="400" height="1" y="62" fill="#00ff41" opacity="0.2"/>
+  <rect width="400" height="1" y="125" fill="#00ff41" opacity="0.2"/>
+  <rect width="400" height="1" y="188" fill="#00ff41" opacity="0.2"/>
+  
+  <!-- Futuristic sniper rifle -->
+  <g transform="translate(50, 80)" filter="url(#targetGlow)">
+    <!-- Stock -->
+    <path d="M 0 20 L -15 18 L -15 30 L 0 28 Z" fill="#1a1a1a" stroke="#00ff41" stroke-width="1.5"/>
+    <rect x="-12" y="22" width="6" height="2" fill="#00ff41" opacity="0.3"/>
+    
+    <!-- Main barrel -->
+    <rect x="0" y="20" width="120" height="8" fill="#1a1a1a" stroke="#00ff41" stroke-width="1.5" rx="2"/>
+    <line x1="10" y1="22" x2="110" y2="22" stroke="#00ff41" stroke-width="0.5" opacity="0.3"/>
+    <line x1="10" y1="26" x2="110" y2="26" stroke="#00ff41" stroke-width="0.5" opacity="0.3"/>
+    <!-- Barrel details -->
+    <rect x="20" y="21" width="3" height="6" fill="#0a0a0a" stroke="#00ff41" stroke-width="0.5"/>
+    <rect x="40" y="21" width="3" height="6" fill="#0a0a0a" stroke="#00ff41" stroke-width="0.5"/>
+    <rect x="60" y="21" width="3" height="6" fill="#0a0a0a" stroke="#00ff41" stroke-width="0.5"/>
+    <rect x="80" y="21" width="3" height="6" fill="#0a0a0a" stroke="#00ff41" stroke-width="0.5"/>
+    <rect x="100" y="21" width="3" height="6" fill="#0a0a0a" stroke="#00ff41" stroke-width="0.5"/>
+    
+    <!-- Advanced scope -->
+    <ellipse cx="70" cy="15" rx="20" ry="9" fill="#0a0a0a" stroke="#00ff41" stroke-width="1.5"/>
+    <ellipse cx="70" cy="15" rx="16" ry="7" fill="#000000" stroke="#00ff41" stroke-width="0.8"/>
+    <circle cx="70" cy="15" r="6" fill="#1a1a1a" stroke="#ff0000" stroke-width="1"/>
+    <circle cx="70" cy="15" r="4" fill="#ff0000" opacity="0.6">
+      <animate attributeName="opacity" values="0.6;1;0.6" dur="1.5s" repeatCount="indefinite"/>
+    </circle>
+    <!-- Scope mounts -->
+    <rect x="60" y="19" width="3" height="4" fill="#0a0a0a" stroke="#00ff41" stroke-width="0.8"/>
+    <rect x="77" y="19" width="3" height="4" fill="#0a0a0a" stroke="#00ff41" stroke-width="0.8"/>
+    <!-- Scope adjustments -->
+    <circle cx="55" cy="15" r="2" fill="#0a0a0a" stroke="#00ff41" stroke-width="0.8"/>
+    <circle cx="85" cy="15" r="2" fill="#0a0a0a" stroke="#00ff41" stroke-width="0.8"/>
+    
+    <!-- Trigger assembly -->
+    <rect x="115" y="18" width="25" height="12" fill="#0a0a0a" stroke="#00ff41" stroke-width="1.5" rx="1"/>
+    <rect x="118" y="21" width="19" height="6" fill="#1a1a1a" stroke="#00ff41" stroke-width="0.5"/>
+    <path d="M 125 28 Q 125 32 122 32 L 120 32" stroke="#00ff41" stroke-width="1" fill="none"/>
+    
+    <!-- Bipod -->
+    <line x1="90" y1="28" x2="85" y2="38" stroke="#00ff41" stroke-width="1.2"/>
+    <line x1="95" y1="28" x2="100" y2="38" stroke="#00ff41" stroke-width="1.2"/>
+    
+    <!-- Magazine -->
+    <rect x="105" y="28" width="12" height="18" fill="#0a0a0a" stroke="#00ff41" stroke-width="1.2" rx="1"/>
+    <rect x="107" y="30" width="8" height="2" fill="#00ff41" opacity="0.3"/>
+    <rect x="107" y="34" width="8" height="2" fill="#00ff41" opacity="0.3"/>
+    <rect x="107" y="38" width="8" height="2" fill="#00ff41" opacity="0.3"/>
+    
+    <!-- Laser sight beam with particles -->
+    <line x1="140" y1="24" x2="280" y2="24" stroke="url(#redLaser)" stroke-width="2" opacity="0.7">
+      <animate attributeName="opacity" values="0.7;0.3;0.7" dur="1s" repeatCount="indefinite"/>
+    </line>
+    <circle cx="180" cy="24" r="1.5" fill="#ff0000" opacity="0.8">
+      <animate attributeName="cx" from="140" to="280" dur="1.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="220" cy="24" r="1" fill="#ff0000" opacity="0.6">
+      <animate attributeName="cx" from="140" to="280" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  
+  <!-- Bullseye target -->
+  <g transform="translate(300, 105)" filter="url(#targetGlow)">
+    <!-- Pulsing outer rings -->
+    <circle cx="0" cy="0" r="55" fill="none" stroke="#ff0000" stroke-width="1" opacity="0.2">
+      <animate attributeName="r" from="55" to="65" dur="2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" from="0.2" to="0" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    
+    <!-- Target rings -->
+    <circle cx="0" cy="0" r="45" fill="none" stroke="#ff0000" stroke-width="2" opacity="0.3"/>
+    <circle cx="0" cy="0" r="35" fill="none" stroke="#ff3030" stroke-width="2" opacity="0.5"/>
+    <circle cx="0" cy="0" r="25" fill="none" stroke="#ff6060" stroke-width="2" opacity="0.7"/>
+    <circle cx="0" cy="0" r="15" fill="#ff0000" opacity="0.2" stroke="#ff0000" stroke-width="3"/>
+    
+    <!-- Center bullseye -->
+    <circle cx="0" cy="0" r="8" fill="#ff0000" opacity="0.8">
+      <animate attributeName="opacity" values="0.8;1;0.8" dur="1.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="0" cy="0" r="3" fill="#ffffff" opacity="0.9"/>
+    
+    <!-- Crosshair -->
+    <line x1="-50" y1="0" x2="-20" y2="0" stroke="#00ff41" stroke-width="1.5" opacity="0.6"/>
+    <line x1="20" y1="0" x2="50" y2="0" stroke="#00ff41" stroke-width="1.5" opacity="0.6"/>
+    <line x1="0" y1="-50" x2="0" y2="-20" stroke="#00ff41" stroke-width="1.5" opacity="0.6"/>
+    <line x1="0" y1="20" x2="0" y2="50" stroke="#00ff41" stroke-width="1.5" opacity="0.6"/>
+    
+    <!-- Corner brackets with tick marks -->
+    <path d="M -40 -40 L -50 -40 L -50 -50 L -40 -50" stroke="#00ff41" stroke-width="2" fill="none" opacity="0.5"/>
+    <line x1="-48" y1="-45" x2="-52" y2="-45" stroke="#00ff41" stroke-width="1" opacity="0.4"/>
+    <line x1="-45" y1="-48" x2="-45" y2="-52" stroke="#00ff41" stroke-width="1" opacity="0.4"/>
+    
+    <path d="M 40 -40 L 50 -40 L 50 -50 L 40 -50" stroke="#00ff41" stroke-width="2" fill="none" opacity="0.5"/>
+    <line x1="48" y1="-45" x2="52" y2="-45" stroke="#00ff41" stroke-width="1" opacity="0.4"/>
+    <line x1="45" y1="-48" x2="45" y2="-52" stroke="#00ff41" stroke-width="1" opacity="0.4"/>
+    
+    <path d="M -40 40 L -50 40 L -50 50 L -40 50" stroke="#00ff41" stroke-width="2" fill="none" opacity="0.5"/>
+    <line x1="-48" y1="45" x2="-52" y2="45" stroke="#00ff41" stroke-width="1" opacity="0.4"/>
+    <line x1="-45" y1="48" x2="-45" y2="52" stroke="#00ff41" stroke-width="1" opacity="0.4"/>
+    
+    <path d="M 40 40 L 50 40 L 50 50 L 40 50" stroke="#00ff41" stroke-width="2" fill="none" opacity="0.5"/>
+    <line x1="48" y1="45" x2="52" y2="45" stroke="#00ff41" stroke-width="1" opacity="0.4"/>
+    <line x1="45" y1="48" x2="45" y2="52" stroke="#00ff41" stroke-width="1" opacity="0.4"/>
+    
+    <!-- Distance markers -->
+    <text x="-35" y="-55" font-family="monospace" font-size="6" fill="#00ff41" opacity="0.5">100</text>
+    <text x="35" y="-55" font-family="monospace" font-size="6" fill="#00ff41" opacity="0.5" text-anchor="end">100</text>
+    <text x="-35" y="60" font-family="monospace" font-size="6" fill="#00ff41" opacity="0.5">100</text>
+    <text x="35" y="60" font-family="monospace" font-size="6" fill="#00ff41" opacity="0.5" text-anchor="end">100</text>
+  </g>
+  
+  <!-- Enhanced HUD info display -->
+  <g filter="url(#targetGlow)">
+    <!-- Top left data panel -->
+    <rect x="10" y="12" width="110" height="50" fill="#000000" stroke="#00ff41" stroke-width="1" opacity="0.3" rx="2"/>
+    <text x="15" y="25" font-family="monospace" font-size="10" font-weight="bold" fill="#00ff41" opacity="0.9">TARGET LOCKED</text>
+    <line x1="15" y1="27" x2="115" y2="27" stroke="#00ff41" stroke-width="0.5" opacity="0.3"/>
+    <text x="15" y="37" font-family="monospace" font-size="7" fill="#00ff41" opacity="0.6">DIST: 300m</text>
+    <text x="70" y="37" font-family="monospace" font-size="7" fill="#00ff41" opacity="0.6">WIND: 2.1m/s</text>
+    <text x="15" y="46" font-family="monospace" font-size="7" fill="#00ff41" opacity="0.6">TEMP: 21°C</text>
+    <text x="70" y="46" font-family="monospace" font-size="7" fill="#00ff41" opacity="0.6">HUMID: 45%</text>
+    <text x="15" y="55" font-family="monospace" font-size="7" fill="#ff0000" opacity="0.8">STATUS: ACTIVE</text>
+    
+    <!-- Bottom left tactical info -->
+    <rect x="10" y="195" width="100" height="45" fill="#000000" stroke="#00ff41" stroke-width="1" opacity="0.3" rx="2"/>
+    <text x="15" y="207" font-family="monospace" font-size="7" fill="#00ff41" opacity="0.7">AMMUNITION</text>
+    <line x1="15" y1="209" x2="105" y2="209" stroke="#00ff41" stroke-width="0.5" opacity="0.3"/>
+    <text x="15" y="218" font-family="monospace" font-size="8" fill="#00ff41" opacity="0.8">██████████ 10/10</text>
+    <text x="15" y="228" font-family="monospace" font-size="6" fill="#00ff41" opacity="0.6">CALIBER: .338</text>
+    <text x="15" y="236" font-family="monospace" font-size="6" fill="#00ff41" opacity="0.6">VELOCITY: 936m/s</text>
+    
+    <!-- Top right compass -->
+    <circle cx="370" cy="35" r="20" fill="#000000" stroke="#00ff41" stroke-width="1" opacity="0.3"/>
+    <line x1="370" y1="20" x2="370" y2="25" stroke="#ff0000" stroke-width="2"/>
+    <text x="370" y="42" font-family="monospace" font-size="8" fill="#00ff41" text-anchor="middle" opacity="0.7">N</text>
+    <circle cx="370" cy="35" r="3" fill="#ff0000" opacity="0.6"/>
+    <text x="370" y="62" font-family="monospace" font-size="6" fill="#00ff41" text-anchor="middle" opacity="0.6">HDG: 045°</text>
+    
+    <!-- Bottom right range finder -->
+    <rect x="290" y="195" width="100" height="45" fill="#000000" stroke="#00ff41" stroke-width="1" opacity="0.3" rx="2"/>
+    <text x="295" y="207" font-family="monospace" font-size="7" fill="#00ff41" opacity="0.7">RANGEFINDER</text>
+    <line x1="295" y1="209" x2="385" y2="209" stroke="#00ff41" stroke-width="0.5" opacity="0.3"/>
+    <text x="295" y="220" font-family="monospace" font-size="12" font-weight="bold" fill="#ff0000" opacity="0.9">300</text>
+    <text x="330" y="220" font-family="monospace" font-size="8" fill="#00ff41" opacity="0.7">METERS</text>
+    <text x="295" y="230" font-family="monospace" font-size="6" fill="#00ff41" opacity="0.6">PRECISION: ±0.5m</text>
+    <text x="295" y="237" font-family="monospace" font-size="6" fill="#00ff41" opacity="0.6">ANGLE: -2.3°</text>
+  </g>
+  
+  <!-- Additional scope reticle overlay -->
+  <g transform="translate(300, 105)" opacity="0.3">
+    <circle cx="0" cy="0" r="60" fill="none" stroke="#00ff41" stroke-width="0.5" stroke-dasharray="2,2"/>
+    <circle cx="0" cy="0" r="80" fill="none" stroke="#00ff41" stroke-width="0.5" stroke-dasharray="2,2"/>
+  </g>
+  
+  <!-- Scanning line effect -->
+  <line x1="0" y1="125" x2="400" y2="125" stroke="#00ff41" stroke-width="1" opacity="0.2">
+    <animate attributeName="y1" from="0" to="250" dur="3s" repeatCount="indefinite"/>
+    <animate attributeName="y2" from="0" to="250" dur="3s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0.2;0" dur="3s" repeatCount="indefinite"/>
+  </line>
+  
+</svg>
